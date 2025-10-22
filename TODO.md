@@ -1,0 +1,6 @@
+- [x] Agregar URL de API de DolarVzla
+- [x] Modificar fetchAndStoreRate para priorizar DolarVzla
+- [x] Implementar método fetchFromDolarVzla
+- [ ] Probar la integración de la API
+- [ ] Verificar que se almacene correctamente en la base de datos
+- [ ] Probar fallbacks si la API falla
